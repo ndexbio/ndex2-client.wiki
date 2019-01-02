@@ -43,7 +43,7 @@ v0.3.0
 v0.4.0
 ```
 
-Now update the **ndex2/\_\_init\_\_.py**.  Omit the **v** when setting the version in the file.
+Be sure to update the `version` in **ndex2/\_\_init\_\_.py**.  Omit the **v** when setting the version in the file.
 
 Commit the above changes and push to **master**:
 
