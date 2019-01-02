@@ -30,7 +30,7 @@ Lint should not complain
 
 # Committing code
 
-Before doing a release, the code must be assigned a new version, committed to github, and tagged in the github repo.  
+Before doing a release, the code must be assigned a new [version](Versioning-scheme), committed to github, and tagged in the github repo.  
 
 First run **git tag** to find the latest version.  Pick the next highest version number.  The tags in github start with **v** because versions cannot start with numeric value.  
 
@@ -42,6 +42,8 @@ v0.2.0
 v0.3.0
 v0.4.0
 ```
+
+**NOTE:** Versions should adhere to this [scheme](Versioning-scheme)
 
 Be sure to update the `version` in **ndex2/\_\_init\_\_.py**.  Omit the **v** when setting the version in the file.
 
