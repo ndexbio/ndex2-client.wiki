@@ -28,6 +28,11 @@ make lint
 ```
 Lint should not complain
 
+
+# Integration testing
+
+See [Integration testing](Integration-testing)
+
 # Committing code
 
 Before doing a release, the code must be assigned a new [version](Versioning-scheme), committed to github, and tagged in the github repo.  
