@@ -14,4 +14,4 @@ Defined as:
 
 If releasing a **Release Candidate** then `rc#` should be appended to end of release ie `2.0.1rc2`
 
-If releaseing a **Development Release** then `dev#` should be appended to end of release ie `2.0.1dev1`
+If releasing a **Development Release** then `dev#` should be appended to end of release ie `2.0.1dev1`
