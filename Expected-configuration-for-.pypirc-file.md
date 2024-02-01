@@ -10,12 +10,14 @@ index-servers=
     pypi
     testpypi
 
+[pypi]
+username = __token__
+password = <API TOKEN FROM PYPI>
+
 [testpypi]
 repository:https://test.pypi.org/legacy/
-username = <USERNAME>
-password = <PASSWORD>
+username = __token__
+password = <API TOKEN FROM TEST PYPI>
 
-[pypi]
-username:<USERNAME>
-password:<PASSWORD>
+
 ```
